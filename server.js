@@ -18,7 +18,10 @@ await connectDB();
 await connectCloudinary();
 
 // Allow multiple origins
-const allowedOrigins = ['http://localhost:5173', 'https://greencart-sand.vercel.app'];
+const allowedOrigins = [
+  'http://localhost:5173',
+  'https://asanoshop-client.amirhsnslh2003.workers.dev'
+];
 
 // Middleware Configuration
 app.use(express.json());
