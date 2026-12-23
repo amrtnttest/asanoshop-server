@@ -249,7 +249,7 @@ const products = [
 
 const seed = async () => {
   try {
-    await mongoose.connect(`${MONGODB_URI}/greencart`);
+    await mongoose.connect(MONGODB_URI);
     console.log("✅ اتصال به دیتابیس برقرار شد");
 
     await Product.deleteMany({});
