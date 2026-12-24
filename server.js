@@ -20,7 +20,7 @@ await connectCloudinary();
 // Allow multiple origins
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://asanoshop-client.amirhsnslh2003.workers.dev'
+  'https://asanoshop-client.mypa92778.workers.dev'
 ];
 
 // Middleware Configuration
